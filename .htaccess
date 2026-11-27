@@ -1,0 +1,22 @@
+# Einstellungen für den Webspace (Apache-Webserver, z. B. bei netcup).
+# Diese Datei wird beim Bauen unverändert in den Ordner „out“ kopiert.
+
+# Eigene, deutsche Fehlerseite
+ErrorDocument 404 /404.html
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # Alte Adressen der früheren WordPress-Seite dauerhaft (301) auf die neuen Seiten umleiten,
+  # damit Google-Treffer und alte Links (z. B. auf Instagram) weiter funktionieren.
+  RewriteRule ^anette-klaas/?$ /gemeinderat/anette-klaas/ [R=301,L]
+  RewriteRule ^harald-langfeld/?$ /gemeinderat/harald-langfeld/ [R=301,L]
+  RewriteRule ^julia-olinger/?$ /gemeinderat/julia-olinger/ [R=301,L]
+  RewriteRule ^wp-content/uploads/Mitgliedsantrag\.pdf$ /downloads/mitgliedsantrag-neutrale-liste.pdf [R=301,L]
+  RewriteRule ^wp-content/uploads/Satzung\.pdf$ /downloads/satzung-neutrale-liste.pdf [R=301,L]
+  RewriteRule ^(comments/)?feed/?$ / [R=301,L]
+  # /impressum/ und /datenschutz/ haben dieselbe Adresse wie früher – keine Umleitung nötig.
+</IfModule>
+
+# Hinweis: Die Umleitung von http:// auf https:// am besten in Plesk einschalten
+# („Dauerhafte, SEO-sichere 301-Weiterleitung von HTTP zu HTTPS“).
