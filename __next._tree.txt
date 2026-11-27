@@ -1,7 +1,7 @@
-:HL["/neutrale-liste-wt/_next/static/chunks/0d3teyn2lht7..css","style"]
+:HL["/neutrale-liste-wt/_next/static/chunks/0qap7bzld1~un.css","style"]
 :HL["/neutrale-liste-wt/_next/static/media/Geist_Variable-s.p.17t5-sg0s7xek.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/neutrale-liste-wt/images/logo.png","image"]
 :HL["/neutrale-liste-wt/images/illustration-waldshut-tiengen.svg","image"]
 :HL["/neutrale-liste-wt/images/gruppenfoto.jpg","image",{"fetchPriority":"high"}]
 :HL["/neutrale-liste-wt/images/sitzverteilung-2024.png","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}},"staleTime":300,"buildId":"Kq9gHRHx44RZ-cQp_Kuvz"}
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}},"staleTime":300,"buildId":"qSg2dpAqFMQzJ3RgfKP8w"}
