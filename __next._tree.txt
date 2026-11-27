@@ -4,4 +4,4 @@
 :HL["/neutrale-liste-wt/images/illustration-waldshut-tiengen.svg","image"]
 :HL["/neutrale-liste-wt/images/gruppenfoto.jpg","image",{"fetchPriority":"high"}]
 :HL["/neutrale-liste-wt/images/sitzverteilung-2024.png","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}},"staleTime":300,"buildId":"k6Q5yaIfoQdTSyHOvIY6B"}
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}},"staleTime":300,"buildId":"ebSp8_JEQRO4fZgAHG_MU"}
