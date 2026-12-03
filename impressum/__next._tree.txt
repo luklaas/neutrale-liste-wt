@@ -1,4 +1,4 @@
 :HL["/neutrale-liste-wt/_next/static/chunks/0793j-z4azyn0.css","style"]
 :HL["/neutrale-liste-wt/_next/static/media/Geist_Variable-s.p.17t5-sg0s7xek.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/neutrale-liste-wt/images/logo.png","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"impressum","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"eFpOkk6DW7UE5x6NUjtw4"}
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"impressum","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"ph5D1c_t9Z_HjcMp_sp3R"}
